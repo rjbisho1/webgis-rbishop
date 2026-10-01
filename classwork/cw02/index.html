@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tempe Outdoor Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <img src="tempe.jpg" alt="Outdoor scene in Tempe">
+        <h1>Tempe Outdoor Finder</h1>
+
+        <nav>
+            <a href="#">Map</a>
+            <a href="#">About</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <aside class="sidebar">
+            <h2>Layers</h2>
+
+            <!-- These checkboxes represent the map layers. -->
+            <label><input type="checkbox" checked> Parks</label>
+            <label><input type="checkbox"> Bike Paths</label>
+            <label><input type="checkbox"> Water Fountains</label>
+
+            <h2>Data Sources</h2>
+            <ul>
+                <li>
+                    <a href="https://www.openstreetmap.org/">OpenStreetMap</a>
+                </li>
+            </ul>
+        </aside>
+
+        <div class="map-wrapper">
+            <div id="map">MAP GOES HERE</div>
+            <button class="map-control">Locate me</button>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>GIS 494/598 - Tempe Outdoor Finder</p>
+    </footer>
+    
+</body>
+</html>
