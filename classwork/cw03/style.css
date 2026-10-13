@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f1e8;
+    color: #222222;
+    margin: 40px;
+}
+
+h1 {
+    color: #7a3e00;
+}
+
+p {
+    margin-bottom: 16px;
+}
+
+label {
+    display: inline-block;
+    width: 110px;
+}
+
+input {
+    padding: 6px;
+}
+
+button {
+    background-color: #7a3e00;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+}
+
+#total {
+    font-weight: bold;
+}
+
+#report {
+    margin-top: 20px;
+}
