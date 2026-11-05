@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tempe Outdoor Finder</title>
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <img src="tempe.jpg" alt="Outdoor scene in Tempe">
+        <h1>Tempe Outdoor Finder</h1>
+
+        <nav>
+            <a href="#">Map</a>
+            <a href="#">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <aside class="sidebar">
+            <h2>Layers</h2>
+
+            <label>
+                <input type="checkbox" data-layer="centers" checked>
+                Cooling centers
+            </label>
+
+            <label>
+                <input type="checkbox" data-layer="hydration">
+                Hydration stations
+            </label>
+
+            <label>
+                <input type="checkbox" data-layer="stops">
+                Rail stops
+            </label>
+
+            <label>
+                <input type="checkbox" data-layer="cities">
+                Cities
+            </label>
+
+            <h2>Selected</h2>
+            <p id="selected">Click a site.</p>
+
+            <ul>
+                <li>
+                    <a href="https://www.openstreetmap.org/">
+                        OpenStreetMap
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+        <div class="map-wrapper">
+            <div id="map"></div>
+            <button class="map-control" id="locate">Locate me</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>GIS 494/598 - Tempe Outdoor Finder</p>
+    </footer>
+</body>
+
+</html>
