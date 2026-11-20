@@ -1,4 +1,7 @@
+
 # webgis-rbishop
+
+GIS 494/598 WebGIS coursework and lab assignments.
 
 Author: Ryan Bishop
 
