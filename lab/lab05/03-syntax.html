@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Legend - Card Style</title>
+
+    <!-- Loads the ArcGIS tools needed for the map. -->
+    <script type="module" src="https://js.arcgis.com/calcite-components/3.3.3/calcite.esm.js"></script>
+    <script src="https://js.arcgis.com/4.34/"></script>
+    <script type="module" src="https://js.arcgis.com/4.34/map-components/"></script>
+
+    <!-- Makes the map fill the screen. -->
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+        }
+
+        arcgis-map {
+            display: block;
+            height: 100vh;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Displays the map, sets its location, zoom, and background. -->
+    <arcgis-map
+        item-id="10f5128431d44f9180d9936834100ac5"
+        basemap="gray-vector"
+        zoom="8"
+        center="-99.17, 19.4">
+
+        <!-- Adds zoom buttons. -->
+        <arcgis-zoom slot="top-left"></arcgis-zoom>
+
+        <!-- Shows the map legend. -->
+        <arcgis-legend
+            legend-style="card"
+            slot="bottom-left">
+        </arcgis-legend>
+
+    </arcgis-map>
+
+    <script type="module">
+        const esriConfig = await $arcgis.import("@arcgis/core/config.js");
+
+        // esriConfig.apiKey;
+    </script>
+</body>
+</html>

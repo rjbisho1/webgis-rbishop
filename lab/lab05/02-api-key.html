@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Use an API Key</title>
+
+    <script type="module" src="https://js.arcgis.com/calcite-components/3.3.3/calcite.esm.js"></script>
+    <script src="https://js.arcgis.com/4.34/"></script>
+    <script type="module" src="https://js.arcgis.com/4.34/map-components/"></script>
+
+    <style>
+        html, body {
+            background-color: var(--calcite-ui-foreground-2);
+            padding: 0;
+            margin: 0;
+            width: 100vw;
+            height: 100vh;
+        }
+
+        arcgis-map {
+            display: block;
+            height: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <arcgis-map basemap="topo-vector" zoom="13" center="-118.805, 34.027"></arcgis-map>
+
+    <script type="module">
+        const esriConfig = await $arcgis.import("@arcgis/core/config.js");
+
+    </script>
+</body>
+</html>
